@@ -27,7 +27,7 @@
   const hd = d.querySelector('.hd'), dusk = d.getElementById('dusk'), spinLine = dusk && dusk.querySelector('.dusk__spin');
   if (!soft.length) return;
 
-  // ---- Step 4：ピン留めした 1 台の箱庭が、スクロールで 25 分 → 2 時間 → 4 時間 → 7 時間と建つ
+  // ---- Step 4：ピン留めした 1 台の箱庭が、スクロールで はじめ（30 分。「25 分」は出さない：2026-11-28）→ 2 時間 → 4 時間 → 7 時間と建つ
   // 条件は site.css の「Step 4 のピン留め」と同じ。外れたら（動きを減らす・背の低い画面）、4 枚を並べた形のまま
   const GROW_Q = mq('(prefers-reduced-motion: no-preference) and (min-height: 520px)');
   const grow = d.getElementById('grow');
@@ -36,7 +36,7 @@
   const gH = grow && grow.querySelector('[data-gh]'), gMin = grow && grow.querySelector('[data-gm]');
   const G_S = [0, 0.16, 0.41, 0.66]; // 各段の現れはじめ（0.12 で建ちおわる）
   const G_AT = [25, 120, 240, 420]; // 目盛りの 4 本（分）
-  const G_PT = [[0, 25], [0.08, 25], [0.28, 120], [0.34, 120], [0.53, 240], [0.59, 240], [0.78, 420], [1, 420]]; // 進み p → 分
+  const G_PT = [[0, 30], [0.08, 30], [0.28, 120], [0.34, 120], [0.53, 240], [0.59, 240], [0.78, 420], [1, 420]]; // 進み p → 分
   let G = null, gLast = {};
   const gSet = (k, v, f) => { if (gLast[k] !== v) { gLast[k] = v; f(v); } };
   const growClear = () => {

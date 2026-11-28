@@ -458,7 +458,7 @@ html:not(.js) .dusk__spin { top: auto; bottom: 48px; }
 /* ポモドーロ：文の下に、時間の目盛り（左端 5 分・右端 120 分。25 分の位置 (25 − 5) / (120 − 5) = 17.4% に灯りの点、その真上に 25:00）。
    Step 4 の目盛りと同じ「真鍮の目盛り」の仲間。細かい刻みは入れない。飾り（aria-hidden）で、中身は本文が言っている。
    高さ 68px：数字 28 ／ 間 10 ／ 線の帯 9 ／ 間 6 ／ ラベル 15 */
-.cat__dial { --at: 17.4%; position: relative; width: min(100%, 360px); height: 68px; margin-top: 18px; }
+.cat__dial { --at: 34.8%; /* 45 分の位置（(45 − 5) ÷ 115）。25:00 はやめた：2026-11-28 */ position: relative; width: min(100%, 360px); height: 68px; margin-top: 18px; }
 .cat__dial-t { position: absolute; left: var(--at); top: 0; transform: translateX(-50%); font: 200 28px/1 "Jost", sans-serif; letter-spacing: .02em; color: var(--cream); white-space: nowrap; }
 .cat__dial-bar { position: absolute; left: 0; right: 0; top: 38px; height: 9px;
   background: linear-gradient(rgba(244, 240, 232, .5), rgba(244, 240, 232, .5)) left top / 1px 9px no-repeat,
